@@ -1,2 +1,2 @@
-print("Hello World!")
-# hi if you're reading
+print("Hello Mars!")
+# hi if you're reading at Mars
